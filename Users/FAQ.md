@@ -6,7 +6,7 @@ A: The `profile` setting allows you to name your configuration. It's useful when
 - `default`: This is the default profile and is setup for streaming, it excludes remuxes, and limits to 1080p and 720p. This profile is great for those that don't wish to transcode.
 - `best`: This will try and find the highest quality torrents available, this is the most restrictive.
 
-> :note: Profiles are still subject to the `fetch` settings, so if a torrent is not `fetch` enabled, it will not be processed, regardless of profile settings!
+> [!NOTE] Profiles are still subject to the `fetch` settings, so if a torrent is not `fetch` enabled, it will not be processed, regardless of profile settings!
 
 ### Q: How do I use the "require" setting?
 A: The "require" setting lets you specify patterns that must be present in a torrent name for it to be considered. These patterns can be simple strings or regular expressions. For example:
@@ -38,7 +38,7 @@ A: The "**languages**" setting has three sub-settings:
 
 Example: `["es", "de", "fr", "ja"]`
 
-> :note: 
+> [!NOTE] 
 > All language preferences use ISO 639-1 two-letter language codes.
 
 ## Options Settings
@@ -66,7 +66,7 @@ These filters help ensure that only higher quality releases are considered, impr
 ### Q: How does the "remove_ranks_under" option work?
 A: The `remove_ranks_under` option (default -10000) sets a minimum rank threshold. Torrents ranked below this value will be excluded from results.
 
-> :note: Bonus tip! If you want to exclude torrents that don't get ranked or have a negative rank, you can set this to `0`. Ensuring you only get positive ranked torrents in your results.
+> [!NOTE] Bonus tip! If you want to exclude torrents that don't get ranked or have a negative rank, you can set this to `0`. Ensuring you only get positive ranked torrents in your results.
 
 ### Q: What does "remove_unknown_languages" do?
 A: When set to True, the `remove_unknown_languages` option (default False) will exclude torrents that don't have a language in the title.
@@ -87,7 +87,7 @@ A: Custom ranks allow you to assign specific values to various attributes of tor
 
 Ranks are additive, so a higher rank will be prioritized over a lower rank. You can use this to your advantage to fine tune the torrents that are picked up. 
 
-> :note: 
+> [!NOTE] 
 > You can set a negative rank to subtract from the overall rank. This is useful if you want to ignore certain torrents.
 > Example: `-100` will be subtracted from the overall rank.
 
